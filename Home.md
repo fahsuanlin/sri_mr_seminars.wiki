@@ -13,15 +13,11 @@ abstract
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_GuillaumeGilbert.png]]
 
 ## Autonomous MRI (June 23, 2021)
-**Juan Santos (HeartVista)**
-
-abstract.
+**Juan Santos (with JayKumar Patel and Bonny Biswas) (HeartVista)**
 
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/info_Heartvista.png]]
 
 ## Developing SIGNA™ 7.0T (July 7, 2021)
 **Doug Kelley (GE)**
-
-abstract.
 
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_DougKelley.png]]
