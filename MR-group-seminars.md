@@ -1,10 +1,16 @@
 
 ***
-## 7T MRI 
+## MAGNETOM Terra: New Opportunities in MR
 ### **Robin Heidemann (Siemens Healthcare)**
 ### April 28, 2021
 
 Two decades of research and development have brought us here, to the point where 7T MR became clinical. This has expanded the application of 7T MR from pure research to translational research and clinical use. In this talk, I will show you examples from these areas that will demonstrate what the title promises.
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_RobinHeidemann.png]]
+
+Robin M. Heidemann, Ph.D. is the Director of Ultra-High Field MR Pre-development at Siemens Healthineers. 
+
+Robins ‘MR Life’ began 1999 with his master studies in Physics on parallel MRI at the University of Wuerzburg. It was followed by a PhD working together with Mark Griswold on parallel imaging methods, such as GRAPPA. After this he joined Siemens in Erlangen as an application developer in the Advanced Neuro Imaging Team for two years. He went back to academia to work for five years as a senior research scientist at the Max Planck Institute for Human Cognitive and Brain Sciences in Leipzig. In this time, he developed new methods, exploring the potential of 7T for ultra-high resolution functional and diffusion MRI. Since 2012 he is a member of the ultra-high field team at Siemens Healthineers. Currently, Robin is the head of the UHF pre-development at Siemens Healthineers, and he is in charge of the UHF global collaboration and application development.
 
 ***
 ## Multi-dimensional diffusion-encoding 
