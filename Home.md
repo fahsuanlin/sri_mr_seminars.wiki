@@ -8,8 +8,6 @@ Two decades of research and development have brought us here, to the point where
 ## Multi-dimensional diffusion-encoding (May 26, 2021)
 **Guillaume Gilbert (Philips Healthcare)**
 
-abstract
-
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_GuillaumeGilbert.png]]
 
 ## Autonomous MRI (June 23, 2021)
