@@ -1,3 +1,30 @@
+***
+## Advanced MRI in CNS and prostate malignancies 
+### **Jay Detsky (Sunnybrook Odette Cancer Centre)**
+### July 21, 2021
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20210721_JayDetsky.png]]
+
+***
+## Developing SIGNA 7.0T 
+### **Douglas Kelley (GE)**
+### July 7, 2021
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_DougKelley.png]]
+
+
+***
+## Autonomous MRI 
+### **Juan Santos (with JayKumar Patel and Bonny Biswas) (HeartVista)**
+### June 23, 2021
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/info_Heartvista.png]]
+
+***
+## Multi-dimensional diffusion-encoding 
+### **Guillaume Gilbert (Philips Healthcare)**
+### May 26, 2021
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_GuillaumeGilbert.png]]
 
 ***
 ## MAGNETOM Terra: New Opportunities in MR
@@ -11,25 +38,3 @@ Two decades of research and development have brought us here, to the point where
 Robin M. Heidemann, Ph.D. is the Director of Ultra-High Field MR Pre-development at Siemens Healthineers. 
 
 Robins ‘MR Life’ began 1999 with his master studies in Physics on parallel MRI at the University of Wuerzburg. It was followed by a PhD working together with Mark Griswold on parallel imaging methods, such as GRAPPA. After this he joined Siemens in Erlangen as an application developer in the Advanced Neuro Imaging Team for two years. He went back to academia to work for five years as a senior research scientist at the Max Planck Institute for Human Cognitive and Brain Sciences in Leipzig. In this time, he developed new methods, exploring the potential of 7T for ultra-high resolution functional and diffusion MRI. Since 2012 he is a member of the ultra-high field team at Siemens Healthineers. Currently, Robin is the head of the UHF pre-development at Siemens Healthineers, and he is in charge of the UHF global collaboration and application development.
-
-***
-## Multi-dimensional diffusion-encoding 
-### **Guillaume Gilbert (Philips Healthcare)**
-### May 26, 2021
-
-[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_GuillaumeGilbert.png]]
-
-***
-## Autonomous MRI 
-### **Juan Santos (with JayKumar Patel and Bonny Biswas) (HeartVista)**
-### June 23, 2021
-[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/info_Heartvista.png]]
-
-
-
-***
-## Advanced MRI in CNS and prostate malignancies 
-### **Jay Detsky (Sunnybrook Odette Cancer Centre)**
-### July 21, 2021
-
-[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20210721_JayDetsky.png]]
