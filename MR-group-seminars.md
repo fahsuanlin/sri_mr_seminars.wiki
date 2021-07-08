@@ -12,6 +12,7 @@
 
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_DougKelley.png]]
 
+[video](https://utoronto-my.sharepoint.com/:v:/r/personal/fahsuan_lin_utoronto_ca/Documents/mri_group_seminars_video/20210707_douglas_kelley.mp4?csf=1&web=1&e=O5J3YW)
 
 ***
 ## Autonomous MRI 
