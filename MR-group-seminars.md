@@ -25,9 +25,11 @@ Robins ‘MR Life’ began 1999 with his master studies in Physics on parallel M
 ### June 23, 2021
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/info_Heartvista.png]]
 
-***
-## [Developing SIGNA™ 7.0T](https://utoronto-my.sharepoint.com/:v:/g/personal/fahsuan_lin_utoronto_ca/EV2BDc_xcFpCkC93MefTD0cBuDJMGu_rB7ETmFq6Py4UAg?e=rUURjc) 
-### **Doug Kelley (GE)**
-### July 7, 2021
 
-[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_DougKelley.png]]
+
+***
+## Advanced MRI in CNS and prostate malignancies 
+### **Jay Detsky (Sunnybrook Odette Cancer Centre)**
+### July 21, 2021
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20210721_JayDetsky.png]]
