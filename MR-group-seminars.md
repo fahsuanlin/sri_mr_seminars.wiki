@@ -1,6 +1,6 @@
 ***
 ## MR spectroscopy basics
-### **JWendy Oadkden and Jamie Near (Sunnybrook Research Institute)**
+### **Wendy Oakden and Jamie Near (Sunnybrook Research Institute)**
 ### August 18, 2021
 
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20210818_Oakden_Near.jpg]]
