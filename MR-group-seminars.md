@@ -1,4 +1,11 @@
 ***
+## MR spectroscopy basics
+### **JWendy Oadkden and Jamie Near (Sunnybrook Research Institute)**
+### August 18, 2021
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20210818_Oakden_Near.png]]
+
+***
 ## Advanced MRI in CNS and prostate malignancies 
 ### **Jay Detsky (Sunnybrook Odette Cancer Centre)**
 ### July 21, 2021
