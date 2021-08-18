@@ -5,6 +5,8 @@
 
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20210818_Oakden_Near.jpg]]
 
+[video](https://utoronto-my.sharepoint.com/:v:/r/personal/fahsuan_lin_utoronto_ca/Documents/mri_group_seminars_video/20210818_wendy_oakden_jamie_near.mp4?csf=1&web=1&e=wFBB1Y)
+
 ***
 ## Advanced MRI in CNS and prostate malignancies 
 ### **Jay Detsky (Sunnybrook Odette Cancer Centre)**
