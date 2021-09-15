@@ -1,4 +1,13 @@
 ***
+## "Predicting the Outcome of Stereotactic Radiotherapy in Brain Metastasis using AI and MRI"
+## “Applications of Multivariate Modelling in Cancer MRI”
+ 
+### **Wendy Seyed Ali Jalalifar and Aravinthan Jegatheesan (York University and Sunnybrook Research Institute)**
+### September 15, 2021
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20210915_Jalalifar_Jegatheesan.jpg]]
+
+***
 ## MR spectroscopy basics
 ### **Wendy Oakden and Jamie Near (Sunnybrook Research Institute)**
 ### August 18, 2021
