@@ -1,4 +1,13 @@
 ***
+## "Creating an open-source MRI console. OCRA now and in the future"
+
+ 
+### **Thomas Witzel (Q Bio)**
+### October 13, 2021
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20211013_ThomasWitzel.png]]
+
+***
 ## "Predicting the Outcome of Stereotactic Radiotherapy in Brain Metastasis using AI and MRI"
 ## “Applications of Multivariate Modelling in Cancer MRI”
  
