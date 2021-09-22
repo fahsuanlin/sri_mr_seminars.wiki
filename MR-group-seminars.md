@@ -2,7 +2,7 @@
 ## "Creating an open-source MRI console. OCRA now and in the future"
 
  
-### **Thomas Witzel (Q Bio)**
+### **Thomas Witzel (Q Bio Inc.)**
 ### October 13, 2021
 
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/bio_20211013_ThomasWitzel.png]]
