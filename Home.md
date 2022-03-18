@@ -1,4 +1,21 @@
 ***
+## “Combined diffusion-relaxometry techniques” and “Improving the sensitivity and specificity of functional magnetic resonance imaging”
+ 
+### **Dr. Colleen Bailey and Dr. Hsin-Ju Lee (Sunnybrook Research Institute)**
+### March 23, 2022
+
+### Dr. Colleen Bailey
+Colleen Bailey is an MR physicist working on MRI methods for cancer therapy response. She uses biophysical models to explore the relationship of cellular changes with diffusion and relaxation MRI. These have revealed changes in cellularity and membrane water exchange resulting from cell death following cancer treatment.
+### Combined diffusion-relaxometry techniques
+Limitations in diffusion MRI, along with new acquisition and reconstruction techniques, have led to renewed interest in combined diffusion-relaxation MRI protocols in the diffusion community. I will present a summary of this history and a recent review paper (doi: 10.1002/mrm.28963), considering what 2D diffusion-relaxation methods can and cannot tell us. The lessons learned are likely to be of broader interest beyond MRI diffusion and get to questions about research studying biological mechanisms versus clinical applications.Speaker 2: 
+
+### Dr. Hsin-Ju Lee
+With the training in cognitive neuroscience and human neuroimaging, Dr. Hsin-Ju Lee is currently a postdoctoral researcher at Sunnybrook Research Institute. Hsin-Ju has been focusing on developing and applying neuroimaging tools and psychological tasks to better understand brain functions and dysfunction. Her research projects use the integration of fMRI, EEG, and TMS to study the neural mechanisms supporting executive controls. She also applies these methods to improve the medical and surgical treatments for schizophrenia, attention-deficit hyperactive and epilepsy patients.Presentation Title: Improving the sensitivity and specificity of functional magnetic resonance imaging
+### Improving the sensitivity and specificity of functional magnetic resonance imaging
+Functional magnetic resonance imaging (fMRI) has been used extensively to suggest "active brain areas" in healthy individuals' cognitive processes, emotional states, and perception. This technique has also been applied to help diagnose, assess, and manage neurological and psychiatric disorders. While fMRI benefits from non-invasiveness and relatively high spatial resolution (about 1 mm) for whole-brain imaging, it has limitations in sensitivity and specificity. In this talk, I will present methods to mitigate these fMRI challenges. Specifically, an emerging trend of using complex naturalistic stimuli will be introduced to probe the brain function and dysfunction more sensitively in an ecologically valid setting. Then, I will explain how incorporating electrophysiological measurements, including concurrent electroencephalography (EEG) recording with fMRI and invasive stereo-EEG, discloses fMRI signals closely related to typical and abnormal neural activity. Lastly, I will introduce the use of transcranial magnetic stimulation (TMS) to elucidate causal relationships between brain activity and behaviors. Together, advancements in the experimental paradigm design, multimodal imaging, and the integration of imaging and modulation improve the sensitivity and specificity of fMRI in neuroscience studies and clinical applications.
+
+
+***
 ## "Creating an open-source MRI console. OCRA now and in the future"
 
  
