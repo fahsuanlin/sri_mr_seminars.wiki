@@ -4,6 +4,8 @@
 ### **Paul Weavers (Skope Inc.)**
 ### April 13, 2022 
 
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20220413_paulweavers.png]]
+
 Magnetic Resonance Imaging offers an enormously flexible tool to answer questions about the human body. The MR scanner itself is a complex device, but knowledge of encoding fields and the deviations from nominal scanner behavior can reduce measurement uncertainty. These measurements and system characterizations can then be used to compensate for deviations in the image acquisition, whether from systematic or physiologic origin. Additionally, the measurement of these field dynamics can enable new implementations of image acquisition techniques which were previously subject to unacceptable levels of distortion or signal loss.
 
 Dr. Weavers completed his PhD in 2014 at the Mayo Clinic, in Rochester, MN where he focused on patient-specific optimizations of parallel imaging parameters as enabled by high performance computing and receiver coil design.  From there he spent two and a half years as a post-doc with Dr. Matt Bernstein on the final system design and application of a prototype head-only 3T MRI system.  Here Paul contributed to general image quality improvements through implementing field corrections through real-time processing on scanner FPGAs.  From there a stint at GE Healthcare in the MR Engineering department taught Paul quite a lot about the realities around MR system design and productization.
