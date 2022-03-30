@@ -12,6 +12,8 @@ Dr. Weavers completed his PhD in 2014 at the Mayo Clinic, in Rochester, MN where
 
 Paul joined Skope in 2018, and now leads the global sales, marketing and North American support teams.  He focuses quite heavily on ensuring the technical capabilities of a field monitoring system are crystal clear to potential users, and that once the system is delivered it is useful to the researcher.
 
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/mri_seminars_weavers_april2022.pptx]]
+
 ***
 ## “Combined diffusion-relaxometry techniques” and “Improving the sensitivity and specificity of functional magnetic resonance imaging”
  
