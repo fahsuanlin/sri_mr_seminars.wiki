@@ -40,9 +40,15 @@ Functional magnetic resonance imaging (fMRI) has been used extensively to sugges
 
 
 ***
-## "Creating an open-source MRI console. OCRA now and in the future"
-
+## MR Safety: Review and Discussion
+### **Chuck Cunningham (Sunnybrook)**
+### February 9, 2022
  
+The goals of this session will be to review the current safety practices and procedures for our research MRI scanners, talk about improvements / updates that should be made to the current SOPs and generally discuss MR safety related to doing research in the magnet.
+
+
+***
+## "Creating an open-source MRI console. OCRA now and in the future"
 ### **Thomas Witzel (Q Bio Inc.)**
 ### October 13, 2021
 
