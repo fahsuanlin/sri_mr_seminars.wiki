@@ -1,9 +1,9 @@
 ## Upcoming talks
-### October 2022	TBD	Ricardo Otazo (Memorial Sloan Kettering Cancer Center)							
+### October 2022	Ricardo Otazo (Memorial Sloan Kettering Cancer Center)							
 ### September 2022	September 21	Christine Tardif (McGill)								
-### July 2022	July 13	Kamil Uludag (UofT)	3T MRI research						
-### June 2022	TBD	Julie Ottoy (UofT)	Connectomics/gradient project	
-### May 2022	TBD	Jason Stockmann (MGH)	shimming coils
+### July 13 2022	Kamil Uludag (UofT)	3T MRI research						
+### June 2022		Julie Ottoy (UofT)	Connectomics/gradient project	
+### May 2022		Jason Stockmann (MGH)	shimming coils
 
 
 ***
