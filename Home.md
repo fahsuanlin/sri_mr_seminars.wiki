@@ -1,3 +1,11 @@
+## Upcoming talks
+### October 2022	TBD	Ricardo Otazo (Memorial Sloan Kettering Cancer Center)							
+### September 2022	September 21	Christine Tardif (McGill)								
+### July 2022	July 13	Kamil Uludag (UofT)	3T MRI research						
+### June 2022	TBD	Julie Ottoy (UofT)	Connectomics/gradient project	
+### May 2022	TBD	Jason Stockmann (MGH)	shimming coils
+
+
 ***
 ## Encoding field measurement for MRI: Technology basis and application outlook
 
