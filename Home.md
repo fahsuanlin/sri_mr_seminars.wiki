@@ -9,7 +9,7 @@
 ## Blood Flow is the Dominant Factor Influencing Cardiac Magnetic Resonance T2 During Adenosine Stress 
 ### **Jill Weyers (UofT)**
 ### June 22 2022		
-[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/MRgroup2022June22.jpg]]
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/MRgroup2022June22.jpg]]
 
 				
 ***
