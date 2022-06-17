@@ -1,9 +1,17 @@
 ## Upcoming talks
 ### October 2022	Ricardo Otazo (Memorial Sloan Kettering Cancer Center)							
-### September 2022	September 21	Christine Tardif (McGill)								
-### July 13 2022	Kamil Uludag (UofT)	3T MRI research						
-### June 2022		Julie Ottoy (UofT)	Connectomics/gradient project	
+### September 21 2022	Christine Tardif (McGill)								
+### July 13 2022	Kamil Uludag (UofT)	3T MRI research		
 
+***
+## Tau Propagation and Neuroinflammation Along Gradients of Connectivitv in Alzheimer's Disease
+### **Julie Ottoy (Sunnybrook)**
+## Blood Flow is the Dominant Factor Influencing Cardiac Magnetic Resonance T2 During Adenosine Stress 
+### **Jill Weyers (UofT)**
+### June 22 2022		
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/MRgroup2022June22.jpg.png]]
+
+				
 ***
 ## Beyond B0 shimming: Emerging applications of local magnetic field control
 ### **Jason Stockmann (Massachusetts General Hospital)**
