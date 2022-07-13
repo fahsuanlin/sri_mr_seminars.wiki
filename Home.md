@@ -1,7 +1,13 @@
 ## Upcoming talks
 ### October 2022	Ricardo Otazo (Memorial Sloan Kettering Cancer Center)							
-### September 21 2022	Christine Tardif (McGill)								
-### July 13 2022	Kamil Uludag (UofT)	3T MRI research		
+### September 21 2022	Christine Tardif (McGill)							
+
+
+## Overview of my 3T research at UHN
+### **Kamil Uludag (UHN)**
+### July 13 2022	
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20220713_kamiluludag.jpg]]
 
 ***
 ## Tau Propagation and Neuroinflammation Along Gradients of Connectivitv in Alzheimer's Disease
