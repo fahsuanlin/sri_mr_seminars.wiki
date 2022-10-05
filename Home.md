@@ -1,7 +1,7 @@
 ## Upcoming talks
 ### October 2022	Ricardo Otazo (Memorial Sloan Kettering Cancer Center)							
 ### September 21 2022	Christine Tardif (McGill)							
-
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20221005_christinetardif.jpg]]
 
 ## Overview of my 3T research at UHN
 ### **Kamil Uludag (UHN)**
