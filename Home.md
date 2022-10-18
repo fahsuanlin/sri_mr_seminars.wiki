@@ -1,5 +1,16 @@
 ## Upcoming talks
-### October 2022	Ricardo Otazo (Memorial Sloan Kettering Cancer Center)							
+### **Ricardo Otazo (Memorial Sloan Kettering Cancer Center)		**
+### October 26, 2022 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20221026_ricardootazo.jpg]]
+
+Real-time 4D MRI for video-guided adaptive radiotherapy
+
+Abstract: The combination of a MRI scanner with a linear accelerator (linac), known as MR-linac, enables to use MRI to guide radiotherapy on each fraction of the process. The MR-linac has the potential to adapt the delivery of radiation for tumors affected by motion in real-time. However, the slow speed of conventional MRI only enables to perform real-time MRI in 2D, which limits the performance for motion tracking. This talk presents a new approach for real-time 4D MRI called MR SIGnature MAtching (MRSIGMA), which shifts the acquisition and reconstruction burden to an offline learning step to compute a 4D dictionary of 3D motion states and motion signatures that identify each state in a unique way, and an online signature matching step that is able to perform 3D imaging with a total latency of less than 300 ms (including acquisition and reconstruction). The concept of MRSIGMA, real-time implementation on the Elekta Unity MR-linac system and initial validation on patients with pancreatic cancer will be presented.
+
+Bio: Ricardo Otazo is currently the Director of MRI Physics and Member in Physics and Radiology at Memorial Sloan Kettering Cancer Center in New York City. He received his PhD in Engineering from the University of New Mexico in 2007 and was a faculty member in the Department of Radiology at NYU Langone Health before moving to Memorial Sloan Kettering Cancer Center in 2018. Dr. Otazo is a world leader in the development of fast and motion-tolerant MRI techniques using compressed sensing, deep learning and non-cartesian sampling. He is one of the pioneers in the application of compressed sensing for accelerated MRI acquisition and the combination of compressed sensing and non-cartesian acquisition for motion-tolerant body MRI. His more recent interests are the development of artificial intelligence techniques for high-performance MRI and the development of real-time 3D MRI techniques for online adaptive radiotherapy of organs affected by motion using a MR-linac system.
+
+					
 ### September 21 2022	Christine Tardif (McGill)							
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20221005_christinetardif.jpg]]
 
