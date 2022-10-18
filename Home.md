@@ -1,10 +1,10 @@
 ## Upcoming talks
+
+## Real-time 4D MRI for video-guided adaptive radiotherapy
 ### **Ricardo Otazo (Memorial Sloan Kettering Cancer Center)		**
 ### October 26, 2022 
 
 [[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20221026_ricardootazo.jpg]]
-
-Real-time 4D MRI for video-guided adaptive radiotherapy
 
 Abstract: The combination of a MRI scanner with a linear accelerator (linac), known as MR-linac, enables to use MRI to guide radiotherapy on each fraction of the process. The MR-linac has the potential to adapt the delivery of radiation for tumors affected by motion in real-time. However, the slow speed of conventional MRI only enables to perform real-time MRI in 2D, which limits the performance for motion tracking. This talk presents a new approach for real-time 4D MRI called MR SIGnature MAtching (MRSIGMA), which shifts the acquisition and reconstruction burden to an offline learning step to compute a 4D dictionary of 3D motion states and motion signatures that identify each state in a unique way, and an online signature matching step that is able to perform 3D imaging with a total latency of less than 300 ms (including acquisition and reconstruction). The concept of MRSIGMA, real-time implementation on the Elekta Unity MR-linac system and initial validation on patients with pancreatic cancer will be presented.
 
