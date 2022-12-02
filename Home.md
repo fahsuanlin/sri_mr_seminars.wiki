@@ -1,5 +1,18 @@
 ## Upcoming talks
 
+## Cutting-edge technologies for Spinal Cord MRI
+### **Julian Cohen-Adad (Polytechnique Montreal)**
+### December 7, 2022 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/cohenadad_pic.png]]
+
+Abstract:
+Neuroimaging MRI biomarkers include volumetric measures, microstructure imaging such as diffusion-weighted imaging and magnetization transfer, and functional MRI. These biomarkers nicely complement clinical indices and provide objective means to monitor disease evolution in patients. While being very popular in the brain, MRI biomarkers have been slow to translate to the spinal cord because of technical challenges: (i) The need for high resolution and the difficulties in harnessing 7T systems, (ii) Susceptibility artifacts and shimming, (iii) The lack of standardized imaging protocol across vendors and (iv) Unmet needs for analyzing spinal cord MRI data. This talk will be organized around these challenges, by proposing cutting-edge solutions and discussing their pros and cons.
+
+Bio:
+Dr. Cohen-Adad (https://neuro.polymtl.ca/team/faculty/julien-cohen-adad.html) is an Associate Professor at Polytechnique Montreal, Associate Director of the Neuroimaging Functional Unit at the University of Montreal, and Canada Research Chair in Quantitative Magnetic Resonance Imaging. His research focuses on advancing hardware and software methods for MRI to help characterizing pathologies in the central nervous system, with a particular focus in the spinal cord. Dr. Cohen-Adad also dedicates efforts in bringing the community together by developing open source solutions (https://github.com/sponsors/neuropoly). 
+
+
 ## Real-time 4D MRI for video-guided adaptive radiotherapy
 ### **Ricardo Otazo (Memorial Sloan Kettering Cancer Center)		**
 ### October 26, 2022 
