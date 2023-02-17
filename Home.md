@@ -1,5 +1,19 @@
 ## Upcoming talks
 
+
+## MRI and Deep Brain Stimulation
+### **Alexandre Boutet (UHN)**
+### February 22, 2023 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/alexandre_boutet.png]]
+
+Abstract: 
+While also being an effective therapy for various indications, deep brain stimulation (DBS) represents a unique opportunity to also further our understanding of brain circuitry and disease pathophysiology. It lends itself to several types of neuroimaging analyses. Due to recent improvement in MRI safety knowledge, fMRI is now being studied to probe the consequences of stimulation on brain networks. Clinically optimal stimulation produces a characteristic fMRI brain response pattern marked by preferential engagement of the desired circuit. fMRI seems a promising tool to identify clinically optimal stimulation for DBS. 
+
+Bio: 
+Alexandre Boutet completed his Diagnostic Radiology Residency at the University of Toronto in 2022 and he is currently pursuing a fellowship in Neuroradiology at the University of Toronto. Alex completed his Ph.D. during his time in the Clinician Investigation Program (CIP). One of his research interests is using neuro-imaging to understand and improve brain stimulation.
+
+
 ## Cutting-edge technologies for Spinal Cord MRI
 ### **Julian Cohen-Adad (Polytechnique Montreal)**
 ### December 7, 2022 
