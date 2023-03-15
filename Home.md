@@ -4,17 +4,21 @@
 ## Upcoming talks
 
 
-## MRI and Deep Brain Stimulation
-### **Alexandre Boutet (UHN)**
-### February 22, 2023 
+## Minimally invasive measurement of arterial and brain temperature in the mouse
+### **John Sled (Sickkids) and Chris Heyn (Sunnybrook)**
+### March 22, 2023 
 
-[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/alexandre_boutet.png]]
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20230322_johnsled.jpg]]
 
 Abstract: 
-While also being an effective therapy for various indications, deep brain stimulation (DBS) represents a unique opportunity to also further our understanding of brain circuitry and disease pathophysiology. It lends itself to several types of neuroimaging analyses. Due to recent improvement in MRI safety knowledge, fMRI is now being studied to probe the consequences of stimulation on brain networks. Clinically optimal stimulation produces a characteristic fMRI brain response pattern marked by preferential engagement of the desired circuit. fMRI seems a promising tool to identify clinically optimal stimulation for DBS. 
+Heat production and transport is a critical factor in brain metabolism. This presentation will examine the use of temperature sensitive contrast agents for minimally invasive MRI measurement of temperature and heat transport through the blood. Dr. Chris Heyn will provide an introduction to Dr. Sled's talk by providing background of MR thermometry applications.. 
 
 Bio: 
-Alexandre Boutet completed his Diagnostic Radiology Residency at the University of Toronto in 2022 and he is currently pursuing a fellowship in Neuroradiology at the University of Toronto. Alex completed his Ph.D. during his time in the Clinician Investigation Program (CIP). One of his research interests is using neuro-imaging to understand and improve brain stimulation.
+Dr. Heyn is Section Chief of Neuroradiology, Sunnybrook Health Sciences Centre. Assistant Professor in the Department of Medical
+Imaging, University of Toronto and Associate Scientist SRI, Physical Sciences Platform. His current research interests are in the
+evaluation of brain metabolism and blood flow for the diagnosis and management of diseases of the CNS.
+Dr. Sled is a Senior Scientist at the Hospital for Sick Children and a Professor in Medical Biophysics at the University of
+Toronto. His research is focused on biomedical imaging technologies and applications in mouse models of disease
 
 
 ## Cutting-edge technologies for Spinal Cord MRI
