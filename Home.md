@@ -3,6 +3,18 @@
 
 ## Upcoming talks
 
+## Quantification of Fetal Cardiovascular Physiology Using MRI
+### **Chris Macgowan (Sickkids)**
+### April 12, 2023 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20230412_chrismacgowan.png]]
+
+Abstract: 
+Normal fetal development relies on a healthy supply of oxygenated blood. This supply can be disrupted by a variety of conditions including fetal congenital heart disease, placental dysfunction, and fetal anemia. The consequences of inadequate supply range from fetal demise to the injury of critical organs such as the brain, heart and lungs. To better understand fetal cardiovascular physiology in healthy and at-risk pregnancies, we have developed MRI methods to quantify fetal cardiac anatomy, blood flow, blood oxygenation and hematocrit. This information may one-day guide the timing of traditional therapies, such as early delivery, and allow monitoring of emerging therapies that modify the fetal circulation such as maternal oxygen supplementation and surgical correction of fetal cardiovascular anatomy. In this presentation, I will provide a technical overview of fetal cardiovascular MRI and demonstrate application of MRI to animal and human studies of fetal cardiovascular physiology.
+
+Bio: 
+Chris Macgowan obtained his BSc in physics from the University of British Columbia (1993) and his MSc & PhD in medical biophysics from the University of Toronto (1996 & 2000). He was recruited to SickKids in 2000 to support diagnostic imaging and to develop a research program in cardiovascular imaging. He is now a Senior Scientist in the Translational Medicine program of the Research Institute at SickKids, and a Professor in the Departments of Medical Biophysics and Medical Imaging at the University of Toronto. His research involves the development of novel imaging methods to evaluate cardiovascular physiology including quantification of blood flow, blood oxygen saturation, and vascular mechanics in children. Over the last 15 years, his laboratory has focused on measurement of fetal cardiovascular physiology during normal development and in the presence of pathologies such as congenital heart disease and placental insufficiency. He is interested in translating advanced imaging methods into clinical application and collaborates closely with physiologists and clinical investigators in Cardiology and Obstetrics to obtain new insight to the feto-placental circulation. Among his administrative roles, he is scientific director of the research MRI core facility at SickKids, Chair of the ISMRM Placenta and Fetus study group, and organizer of the annual MICCAI Perinatal, Preterm and Paediatric Image Analysis Workshop
+
 
 ## Minimally invasive measurement of arterial and brain temperature in the mouse
 ### **John Sled (Sickkids) and Chris Heyn (Sunnybrook)**
