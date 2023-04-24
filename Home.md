@@ -3,6 +3,21 @@
 
 ## Upcoming talks
 
+
+## Advantages of Hybrid PET-MR in clinical research: dynamic PET (dPET) 
+### **Adam Farag (Toronto General Hospital)**
+### May 12, 2023 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/.png]]
+
+Abstract: 
+Dynamic Positron Emission Tomography (dPET) is a known approach used with 18F-FDG in characterizing tumors. Nevertheless, the development of new radiopharmaceutical tracers has widened the use of dPET to other clinical applications, such as hypoxia. Indeed, a radiopharmaceutical tracer, such as 18F-fluoroazomycin arabinoside (18F-FAZA) appears to be suitable for studying hypoxia using dPET to distinguish between hypoxic and normal tissues. Here, we explore the first attempt to use this approach in Critical Limb Ischemia (CLI).
+
+Bio:
+Adam started his career in medical imaging in 2008. He collaborated with Robarts Research Institute scientists in achieving the first human 129-Xe Hyperpolarized lung imaging in Canada, paving the way to a better understanding of lung functions, and in particular, COPD diseases. Shortly after, he developed the technique and tools to measure the tissue sodium concentration in prostate which can be correlated to cancer stages, as a part of a multiparametric study.  
+When the first PET/MRI scanner came to Canada, he spearheaded, in collaboration with a team of scientists at Lawson Research Institute, the development of the world’s first transparent-to-PET, high-density radiofrequency resonators, particularly for brain imaging. Thereafter, at Western University he furthered his research to improve hybrid PET/MRI cardiovascular imaging by improving the attenuation correction coefficient.  
+Now as a scientist at UHN, he is collaborating with fellow scientists and doctors, in different studies to understand hypoxia through kinetic modelling of the PET uptake. Furthermore, he is collaborating with the PET/MR vendor to improve PET quantification accuracy, by investigating motion / attenuation correction and methods of PET reconstruction techniques
+
 ## Quantification of Fetal Cardiovascular Physiology Using MRI
 ### **Chris Macgowan (Sickkids)**
 ### April 12, 2023 
