@@ -6,9 +6,9 @@
 
 ## Advantages of Hybrid PET-MR in clinical research: dynamic PET (dPET) 
 ### **Adam Farag (Toronto General Hospital)**
-### May 12, 2023 
+### May 24, 2023 
 
-[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20240524_adamfarag.png]]
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20230524_adamfarag.png]]
 
 Abstract: 
 Dynamic Positron Emission Tomography (dPET) is a known approach used with 18F-FDG in characterizing tumors. Nevertheless, the development of new radiopharmaceutical tracers has widened the use of dPET to other clinical applications, such as hypoxia. Indeed, a radiopharmaceutical tracer, such as 18F-fluoroazomycin arabinoside (18F-FAZA) appears to be suitable for studying hypoxia using dPET to distinguish between hypoxic and normal tissues. Here, we explore the first attempt to use this approach in Critical Limb Ischemia (CLI).
