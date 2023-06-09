@@ -3,6 +3,18 @@
 
 ## Upcoming talks
 
+## Robust, high-fidelity image reconstruction from noisy, sub-sampled training data with self-supervised learning
+### **Charles Millard (University of Oxford)**
+### June 14, 2023 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20230614_CharlesMillard.JPG]]
+
+Abstract: 
+MRI's temporal resolution is hindered by an inherently slow data acquisition process. To address this, there has been substantial research attention on methods that aim to reconstruct high quality images from sub-sampled, accelerated acquisitions. In recent years, reconstructing sub-sampled acquisitions with neural networks has emerged as the state of the art. Most such methods assume that a fully sampled, high SNR dataset exists and use fully-supervised training, however, such training data may not be readily available and can be difficult or even infeasible to acquire in practice. In this talk, Charles will discuss self-supervised training methods, where the training data is itself sub-sampled. He will present his recent work which analytically justifies one such method, Self-Supervised Learning via Data Undersampling (SSDU), and proposes modifications and extensions that substantially improve its reconstruction quality and robustness to measurement noise and training hyperparameters.
+
+Bio:
+Dr. Charles Millard is a post-doctoral researcher working in the magnetic resonance physics group at the Wellcome Centre For Integrative Neuroimaging, University of Oxford. His work focuses on methods for image reconstruction from sub-sampled acquisitions with compressed sensing and deep learning. Currently, he is developing self-supervised methods, where a neural network is trained to reconstruct images from sub-sampled examples only. Charles completed his doctorate at the University of Oxford in 2022.
+
 
 ## Advantages of Hybrid PET-MR in clinical research: dynamic PET (dPET) 
 ### **Adam Farag (Toronto General Hospital)**
