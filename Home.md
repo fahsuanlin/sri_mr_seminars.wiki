@@ -3,6 +3,20 @@
 
 ## Upcoming talks
 
+##  Embracing beats and breaths: MR Multitasking for motion-resolved quantitative cardiac imaging
+### **Anthony Christodoulou (Cedars-Sinai Medical Center)**
+### July 12, 2023 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20230712_anthonychristodoulou.jpg]]
+
+Abstract: 
+
+
+Bio:
+Anthony G. Christodoulou, PhD, is an Associate Professor of Biomedical Sciences and the Director of Magnetic Resonance Technology Innovations for the Biomedical Imaging Research Institute at Cedars-Sinai Medical Center, and faculty in Medicine and Bioengineering at the University of California, Los Angeles. He received his doctorate in Electrical and Computer Engineering from the University of Illinois at Urbana-Champaign and his bachelor’s and master’s degrees in Electrical Engineering from the University of Southern California. Prof. Christodoulou's research laboratory develops and translates novel MRI techniques through innovations in MR physics, machine learning, and image reconstruction. His group's primary research focus is on multidimensional quantitative imaging methods for the diagnosis, risk prediction, and treatment monitoring of cardiovascular diseases and cancer. Prof. Christodoulou is an Executive Board member of the SMRA, a Fellow of the SCMR, and a member of the ISMRM, IEEE, and AHA.
+
+
+
 ## Robust, high-fidelity image reconstruction from noisy, sub-sampled training data with self-supervised learning
 ### **Charles Millard (University of Oxford)**
 ### June 14, 2023 
