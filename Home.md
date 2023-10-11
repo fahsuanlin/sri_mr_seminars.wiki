@@ -3,6 +3,17 @@
 
 ## Upcoming talks
 
+##  Evolving MRI Enabled Radiotherapy Strategies for Glioblastoma
+### **James Stewart (Sunnybrook)**
+### Oct 11, 2023 
+
+[[https://github.com/fahsuanlin/sri_mr_seminars/blob/main/images/20231011_jamesstewart.jpg]]
+
+Bio:
+James Stewart graduated with a PhD from the Institute of Biomaterials and Biomedical Engineering at the University of Toronto in 2018 where his thesis focused on improving the accuracy and dosimetric heterogeneity of preclinical irradiation studies. Since then, he has worked as a programmer and researcher in the department of Medical Physics at the Sunnybrook Odette Cancer Institute with a focus on MR-guided central
+nervous system radiotherapy. James has previously been employed in a research capacity at the Princess Margaret Cancer Centre, exploring adaptive radiotherapy strategies for cervix cancer, and at the Spatial-Temporal Targeting and Amplification of Radiation Response (STAR) centre, where he developed automated algorithms for intracellular and intravascular tracking of inventive therapeutics.
+
+
 ##  Embracing beats and breaths: MR Multitasking for motion-resolved quantitative cardiac imaging
 ### **Anthony Christodoulou (Cedars-Sinai Medical Center)**
 ### July 12, 2023 
